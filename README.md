@@ -1,0 +1,1 @@
+Ok Quick reminder that this was made using ai Yes i know you hate this BUT I NEVER GOT TO LEARN HOW TO CODE But if you can you can made a Human made Version If you want so dont go crying im a loser or whatever just accept some people never learned how to do something
